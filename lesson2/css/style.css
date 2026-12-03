@@ -17,6 +17,7 @@ h1 {
     font-size: 50px;
     letter-spacing: -4px;
     text-transform: uppercase;
+    max-width: 630px;
 }
 
 .main a {
