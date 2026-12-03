@@ -1,0 +1,31 @@
+body {
+    box-sizing: border-box;
+    max-width: 100%;
+    font-family: "Roboto", sans-serif;
+    font-size: 14px;
+    color: #2d3134;
+}
+
+.container {
+    max-width: 750px;
+    margin: 0 auto;
+    padding: 0 10px;
+}
+
+h1 {
+    font-weight: 700;
+    font-size: 50px;
+    letter-spacing: -4px;
+    text-transform: uppercase;
+}
+
+.main a {
+    text-decoration: none;
+    color: #2653da;
+}
+
+.main__list li::marker{
+    color: #2653da;
+    font-size: 20px;
+}
+
