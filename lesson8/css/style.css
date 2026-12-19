@@ -1,0 +1,113 @@
+*, *::after, *::before {
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: sans-serif;
+    font-size: 16px;
+    min-height: 100vh;
+    padding: 0 15px;
+}
+
+form {
+    border: 1px solid #333;
+    max-width: 400px;
+    width: 100%;
+    border-radius: 6px;
+    padding: 30px;
+}
+
+fieldset {
+    border: none;
+    margin: 0;
+    padding: 0;
+}
+
+.label {
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+legend {
+    margin-bottom: 15px;
+    padding: 0;
+    font-weight: 700;
+}
+
+.input {
+    display: block;
+    margin-bottom: 20px;
+    width: 100%;
+    padding-left: 5px;
+    border: 1px solid #333;
+    border-radius: 3px;
+}
+
+.input:disabled {
+    opacity: 0.5;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 50px;
+    max-height: 150px;
+}
+
+.checkbox {
+    position: absolute;
+    margin-bottom: 10px;
+    appearance: none;
+    outline: none;
+}
+
+.checkbox::after {
+    position: absolute;
+    content: "";
+    width: 16px;
+    height: 16px; 
+    border: 1px solid #333;
+    border-radius: 4px;
+    cursor: pointer;   
+    /* margin-left: -22px;    */
+}
+
+.checkbox:checked::after {
+    background: url(../images/check-icon.svg) no-repeat center, #9e1fff;
+    border: 1px solid #9e1fff;
+}
+
+.checkbox:disabled::after, .button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.checkbox-label {
+    padding-left: 22px;
+}
+
+.button {
+    border: none;
+    padding: 6px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    background-color: #9e1fff;
+    color: #fff;
+    transition: opacity 0.2s;
+}
+
+.button:hover {
+    opacity: 0.85;
+}
+
+.button:not(:disabled):active {
+    background-color: #8719db;
+    cursor: default;
+}
+
+.input:focus-visible, .button:focus-visible, .checkbox:focus-visible::after {
+    outline: 2px solid #9e1fff;
+    outline-offset: 1px;
+}
